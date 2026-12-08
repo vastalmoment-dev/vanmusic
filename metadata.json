@@ -1,0 +1,6 @@
+{
+  "name": "Van Music",
+  "description": "Next-generation music streaming, real-time audio recognition, universal link-to-audio extraction, and pro audio DSP studio with Liquid Glass theming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
